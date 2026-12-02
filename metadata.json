@@ -1,0 +1,6 @@
+{
+  "name": "ArchiveScope",
+  "description": "Инспектор и AI-аудитор архивов проектов (.tar, .tar.gz, .zip) для глубокого разбора архитектуры и поиска проблем.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
